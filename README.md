@@ -4,7 +4,7 @@ Junior developer from Bogotá, Colombia. I build web apps that use AI to solve e
 
 ## Featured project
 
-### [DevFluent](https://learn-english-app-seven.vercel.app) · [Code](https://github.com/stillzboi/learn-english-app)
+### [DevFluent](https://devfluent-seven.vercel.app) · [Code](https://github.com/stillzboi/devfluent)
 
 An AI English tutor that helps Spanish speakers go from B1 to B2.
 
