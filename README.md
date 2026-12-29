@@ -1,6 +1,6 @@
 # Hi, I'm Samuel 👋
 
-Junior developer from Bogotá, Colombia. I build web apps that use AI to solve everyday problems.
+Junior developer building AI-powered web apps with TypeScript, React, Node.js and Python. I work with Claude Code, AI agents and n8n.
 
 **[Portfolio](https://samuel-castillo-portfolio.vercel.app)**
 
